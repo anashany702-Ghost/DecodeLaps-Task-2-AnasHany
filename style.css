@@ -1,0 +1,308 @@
+/** @format */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  background-color: rgb(137, 137, 211);
+  height: 45px;
+  overflow: hidden;
+}
+
+ul li {
+  display: block;
+  padding: 20px;
+  float: right;
+  text-align: center;
+  list-style-type: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+}
+
+h4 {
+  margin-top: 15px;
+  margin-left: 30px;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+ul li a:hover {
+  color: brown;
+  transition: 0.4s ease-in-out;
+}
+
+.home1 {
+  background: url(./images/Background.jpg);
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+}
+
+.home {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+}
+
+.h1 {
+  margin: 10px 0;
+}
+
+p {
+  margin: 20px 0;
+}
+
+button {
+  font-size: 18px;
+  font-weight: bold;
+  padding: 15px;
+  text-transform: uppercase;
+  border: none;
+  border-bottom: 2px solid rgb(137, 137, 211);
+  background-color: transparent;
+}
+
+button a {
+  color: white;
+  text-decoration: none;
+}
+button a:hover {
+  color: black;
+  transition: 0.4s ease-in-out;
+}
+
+.container {
+  background-color: whitesmoke;
+}
+.container .icon {
+  float: right;
+  text-align: center;
+  width: 33%;
+  margin-top: 20px;
+  margin: 20px 0;
+}
+
+.container h2,
+p {
+  text-align: center;
+  margin-top: 10px;
+}
+.gallery {
+  background-color: whitesmoke;
+}
+
+.gallery h2,
+p {
+  text-align: center;
+}
+
+.gallery {
+  width: 100%;
+  text-align: center;
+}
+
+.gallery .photos img {
+  width: 30%;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+.signup {
+  background: url(./images/street.jpg);
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+  position: relative;
+}
+
+.signup form {
+  display: block;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.signup form input {
+  display: block;
+  padding: 10px;
+  margin: 15px 0;
+  background-color: transparent;
+  border: none;
+  border-bottom: 4px solid white;
+  outline: none;
+  font-size: 19px;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+}
+
+.signup form input::placeholder {
+  color: rgb(38, 28, 61);
+  font-size: 20px;
+  font-family: monospace;
+}
+
+.signup form textarea {
+  background-color: transparent;
+  font-size: 18px;
+  padding: 15px;
+  border: none;
+  border-bottom: 4px solid white;
+  outline: none;
+  color: white;
+}
+
+.signup form textarea::placeholder {
+  color: rgb(38, 28, 61);
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.checkbox {
+  position: absolute;
+  left: 47%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  margin-top: 170px;
+  color: rgb(38, 28, 61);
+  font-weight: bold;
+  font-size: 17px;
+}
+
+.signup button {
+  display: block;
+  margin-top: 450px;
+  color: rgb(38, 28, 61);
+  border-bottom: 3px solid;
+  cursor: pointer;
+}
+
+.signup button:hover {
+  color: white;
+  transition: 0.4s ease-in-out;
+}
+#footer {
+  background-color: #383848;
+  text-align: center;
+  color: #fff;
+  padding: 15px 0;
+  font-size: 14px;
+}
+
+
+@media (max-width: 768px) {
+  nav {
+    height: auto;
+    padding: 6px 0;
+  }
+
+  ul li {
+    float: none;
+    display: inline-block;
+    padding: 10px 12px;
+  }
+
+  h4 {
+    margin: 8px 0 0 15px;
+    font-size: 18px;
+  }
+
+  .home {
+    width: 90%;
+    padding: 0 10px;
+  }
+
+  .home h1 {
+    font-size: 28px;
+  }
+
+  .container .icon {
+    float: none;
+    width: 100%;
+    margin: 15px 0;
+  }
+
+  .gallery .photos img {
+    width: 45%;
+  }
+
+
+  .signup form {
+    width: min(92%, 520px);
+  }
+
+  .checkbox {
+    position: static;
+    transform: none;
+    margin: 20px auto 0;
+    width: min(92%, 520px);
+    text-align: left;
+  }
+
+  .signup button {
+    margin: 18px auto 0;
+    width: min(92%, 520px);
+  }
+}
+
+@media (max-width: 480px) {
+  nav ul {
+    text-align: center;
+    padding: 0 6px;
+  }
+
+  ul li {
+    display: block;
+    padding: 10px 0;
+  }
+
+  h4 {
+    text-align: center;
+    margin-left: 0;
+  }
+
+  .home {
+    top: 45%;
+  }
+
+  .home p {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .gallery .photos img {
+    width: 88%;
+  }
+
+  .signup {
+    height: auto;
+    padding: 25px 0;
+  }
+
+  .signup form {
+    position: static;
+    transform: none;
+    margin: 10px auto 0;
+    width: min(92%, 520px);
+  }
+
+  .signup form input,
+  .signup form textarea {
+    width: 100%;
+  }
+
+  .signup button {
+    width: 92%;
+  }
+}
